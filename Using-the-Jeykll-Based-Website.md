@@ -94,3 +94,11 @@ a name and affiliation will appear awkwardly!
 `avatar` must be the name of an image file in the
 `images/bio` directory.  It should be a square image
 with dimensions 200px X 200 px.
+
+Those who want to brave formatting tweaks will have to
+explore the scss files in `_sass` which are compiled into 
+CSS when the website is built.  SASS is a little trickier
+than raw CSS because of some of the dynamic elements
+and includes.  I've been sticking new raw CSS in
+`_sass/variable.scss` after the `// STAN STYLING`
+comment.
