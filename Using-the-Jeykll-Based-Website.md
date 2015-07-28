@@ -6,7 +6,7 @@ the [So Simple Theme](https://github.com/mmistakes/so-simple-theme).
 The big advantage of Jekyll is that it separates formatting
 with content, making it much easier to maintain content.
 In particular, content can be generated using the plain-text
-[Markdown(http://daringfireball.net/projects/markdown/).
+[Markdown](http://daringfireball.net/projects/markdown/).
 
 Serving The Website Locally
 ===========================
@@ -14,14 +14,14 @@ Serving The Website Locally
 The website can be served locally, substantially easing
 debugging and testing.
 
-First, clone the [repository](https://github.com/stan-dev/website_jekyll)
+First, clone the [repository](https://github.com/stan-dev/stan-dev.github.io)
 locally on your machine.  It should default to the `gh-pages` branch,
 but be sure to double check just in case.
 
 The following assumes that you are on Linux or OS X.  First change
 into the repository,
 ```
-> cd website_jekyll
+> cd stan-dev.github.io
 ```
 then install the necessary Ruby components with
 ```
@@ -29,16 +29,6 @@ then install the necessary Ruby components with
 > bundle install
 ```
 Make sure that you don't run `bundle install` as root!
-
-Now to run locally open up `_config.yml`, comment out the
-URL pointing to GitHub, and uncomment the URL pointing to
-local host.  The config should look like
-```
-#url: http://stan-dev.github.io/website_jekyll
-url: http://localhost:4000
-```
-* Make sure that you revert the config before pushing
-any updates to GitHub! *
 
 Now build the static pages and start the web server.
 ```
@@ -55,19 +45,10 @@ Pushing the Website to GitHub
 Another great feature of Jekyll is its integration with
 GitHub.  When updates are pushed to the gh-pages branch,
 ```
-> git push origin gh-pages
+> git push origin master
 ```
 the website will be built and served at 
-http://stan-dev.github.io/website_jekyll/.
-
-Make sure that `_config.yml` is set appropriately before
-pushing to GitHub!  It should look like
-```
-url: http://stan-dev.github.io/website_jekyll
-#url: http://localhost:4000
-```
-If URL points to localhost then the website served by
-GitHub will be messed up.
+http://stan-dev.github.io
 
 Updating Content
 ================
