@@ -35,6 +35,8 @@ Now build the static pages and start the web server.
 bundle exec jekyll build
 bundle exec jekyll serve
 ```
+The `serve` command will print out the localhost URL to use (`http://0.0.0.0:4000/` when I ran it).
+
 Note that if files are editing while the server is being
 run then the site will be recreated and updated on the fly.
 It's pretty great.
