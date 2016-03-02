@@ -25,7 +25,7 @@ into the repository,
 ```
 then install the necessary Ruby components with
 ```
-> sudo gem install bundler
+> gem install bundler
 > bundle install
 ```
 Make sure that you don't run `bundle install` as root!
